@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="id" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>DramaJepang.com - 99RB Akses Selamanya | Nonton Tanpa Iklan & Tanpa Sensor</title>
+    
+    <!-- Base Styling Fallback to prevent white flash -->
+    <style>
+        html, body {
+            background-color: #07090E !important;
+            color: #F1F5F9 !important;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            overflow-x: hidden;
+        }
+    </style>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome 6 Pro CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts Inter & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#07090E',
+                        surfaceDark: '#0D111A',
+                        surfaceCard: '#141A29',
+                        borderLight: 'rgba(255, 255, 255, 0.12)',
+                        cyberpink: {
+                            400: '#FF2E93',
+                            500: '#FF007A',
+                            600: '#D90062',
+                            700: '#B3004F'
+                        },
+                        cyberpurple: {
+                            500: '#8A2BE2',
+                            600: '#7012CE'
+                        },
+                        neoncyan: '#00F0FF'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Outfit', 'sans-serif']
+                    },
+                    boxShadow: {
+                        'neon-pink': '0 0 25px rgba(255, 0, 122, 0.45)',
+                        'neon-gold': '0 0 25px rgba(245, 158, 11, 0.45)',
+                        'neon-cyan': '0 0 20px rgba(0, 240, 255, 0.35)',
+                        'card-glow': '0 10px 30px -10px rgba(0,0,0,0.8)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .glass-header {
+            background: rgba(7, 9, 14, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .glass-card {
+            background: rgba(20, 26, 41, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .text-gradient-pink {
+            background: linear-gradient(135deg, #FF2E93 0%, #FF007A 50%, #8A2BE2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .text-gradient-gold {
+            background: linear-gradient(135deg, #FBBF24 0%, #F59E0B 50%, #D97706 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Hide scrollbars */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="antialiased text-slate-100 selection:bg-cyberpink-500 selection:text-white pb-20 sm:pb-0 bg-obsidian">
+
+    <!-- Top Promo Banner -->
+    <div class="bg-gradient-to-r from-cyberpink-600 via-cyberpurple-600 to-cyberpink-600 text-white text-[11px] sm:text-xs font-bold py-2 px-4 text-center tracking-wide border-b border-white/10 flex items-center justify-center gap-2 shadow-lg relative z-50">
+        <span class="bg-amber-400 text-obsidian px-2 py-0.5 rounded text-[10px] font-black uppercase tracking-wider animate-pulse">PROMO VIP</span>
+        <span>🔥 Dapatkan Akses 100% Selamanya Cuma <strong class="text-amber-300 font-extrabold underline decoration-amber-300">Rp 99.000</strong> (Sekali Bayar — Tanpa Sensor & Tanpa Iklan)</span>
+    </div>
+
+    <header class="sticky top-0 z-40 glass-header">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+            
+            <!-- Brand Logo -->
+            <div class="flex items-center space-x-3 cursor-pointer group" onclick="scrollToSection('heroSection')">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyberpink-500 via-cyberpurple-600 to-cyberpink-700 flex items-center justify-center shadow-neon-pink group-hover:scale-105 transition duration-300">
+                    <i class="fa-solid fa-play text-white text-base ml-0.5"></i>
+                </div>
+                <div>
+                    <span class="text-xl sm:text-2xl font-black font-heading tracking-wider text-white">
+                        DRAMAJEPANG<span class="text-cyberpink-500">.COM</span>
+                    </span>
+                    <span class="block text-[9px] text-slate-300 font-mono tracking-widest -mt-1 uppercase">NO ADS • NO SENSOR</span>
+                </div>
+            </div>
+
+            <!-- Action Buttons Header -->
+            <div class="flex items-center space-x-2 sm:space-x-3">
+                <button onclick="subscribeVIP()" class="flex items-center space-x-2 bg-gradient-to-r from-amber-500/30 to-cyberpink-500/30 hover:from-amber-500/40 hover:to-cyberpink-500/40 text-amber-300 border border-amber-400/50 px-3.5 py-2 rounded-xl font-black text-xs transition duration-300 shadow-sm">
+                    <i class="fa-solid fa-crown text-amber-400"></i>
+                    <span>99RB AKSES SELAMANYA</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section id="heroSection" class="relative pt-8 pb-12 sm:pt-16 sm:pb-20 overflow-hidden">
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 sm:w-[600px] sm:h-[600px] bg-cyberpink-600/20 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute top-1/3 right-10 w-72 h-72 bg-cyberpurple-600/20 rounded-full blur-[100px] pointer-events-none"></div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 relative z-10 text-center">
+            
+            <div class="flex flex-wrap items-center justify-center gap-2 mb-6">
+                <span class="inline-flex items-center gap-1.5 bg-gradient-to-r from-amber-500/25 to-amber-600/25 border border-amber-400/60 text-amber-300 px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider shadow-md">
+                    <i class="fa-solid fa-crown text-amber-400"></i> 99RB AKSES SELAMANYA
+                </span>
+                <span class="inline-flex items-center gap-1.5 bg-cyberpink-500/20 border border-cyberpink-400/50 text-cyberpink-300 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
+                    <i class="fa-solid fa-ban"></i> TANPA IKLAN & TANPA SENSOR
+                </span>
+            </div>
+
+            <h1 class="text-3xl sm:text-5xl md:text-6xl font-black font-heading text-white tracking-tight leading-tight mb-4">
+                🔥 DRAMA JEPANG TERBARU & <br class="hidden sm:block">
+                <span class="text-gradient-pink">PALING MENGGODA</span>
+            </h1>
+
+            <p class="text-slate-200 text-sm sm:text-lg font-medium max-w-3xl mx-auto leading-relaxed mb-6">
+                CERITA BERANI YANG BIKIN PENASARAN DARI AWAL SAMPAI AKHIR. <br class="hidden sm:block">
+                Bukan cuma tentang cinta. Ada tatapan yang sulit diartikan, hubungan yang dirahasiakan, godaan yang semakin kuat, dan keputusan yang bisa mengubah semuanya.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3 max-w-md mx-auto mb-10">
+                <button onclick="subscribeVIP()" class="w-full sm:w-auto flex items-center justify-center space-x-2 bg-gradient-to-r from-amber-500 via-cyberpink-500 to-cyberpurple-600 hover:from-amber-600 hover:to-cyberpurple-700 text-white font-black px-8 py-4 rounded-2xl transition duration-300 shadow-neon-pink text-xs sm:text-sm tracking-wider active:scale-95">
+                    <i class="fa-solid fa-bolt text-amber-300"></i>
+                    <span>DAPATKAN AKSES 99RB SELAMANYA</span>
+                </button>
+                <button onclick="scrollToSection('koleksiSection')" class="w-full sm:w-auto flex items-center justify-center space-x-2 bg-white/10 hover:bg-white/20 text-white border border-white/20 font-extrabold px-6 py-4 rounded-2xl transition duration-300 text-xs sm:text-sm active:scale-95">
+                    <i class="fa-solid fa-film text-cyberpink-400"></i>
+                    <span>LIHAT KOLEKSI DRAMA</span>
+                </button>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-4xl mx-auto text-left bg-surfaceDark/90 border border-white/15 p-4 rounded-2xl shadow-xl">
+                <div class="flex items-center space-x-2.5">
+                    <div class="w-7 h-7 rounded-lg bg-cyberpink-500/20 flex items-center justify-center text-cyberpink-400 font-bold text-xs shrink-0">✓</div>
+                    <span class="text-xs font-bold text-slate-200">Bisa Nonton via HP & Laptop</span>
+                </div>
+                <div class="flex items-center space-x-2.5">
+                    <div class="w-7 h-7 rounded-lg bg-cyberpink-500/20 flex items-center justify-center text-cyberpink-400 font-bold text-xs shrink-0">✓</div>
+                    <span class="text-xs font-bold text-slate-200">Tampilan Praktis & Cepat</span>
+                </div>
+                <div class="flex items-center space-x-2.5">
+                    <div class="w-7 h-7 rounded-lg bg-cyberpink-500/20 flex items-center justify-center text-cyberpink-400 font-bold text-xs shrink-0">✓</div>
+                    <span class="text-xs font-bold text-slate-200">100% Bebas Iklan Pop-up</span>
+                </div>
+                <div class="flex items-center space-x-2.5">
+                    <div class="w-7 h-7 rounded-lg bg-cyberpink-500/20 flex items-center justify-center text-cyberpink-400 font-bold text-xs shrink-0">✓</div>
+                    <span class="text-xs font-bold text-slate-200">Update Koleksi Pilihan</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="koleksiSection" class="py-14 relative z-10 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4 text-center md:text-left">
+                <div>
+                    <span class="inline-flex items-center gap-1.5 bg-cyberpink-500/20 text-cyberpink-400 border border-cyberpink-500/40 px-3 py-1 rounded-full text-xs font-mono font-bold uppercase tracking-widest mb-2">
+                        <i class="fa-solid fa-film"></i> KOLEKSI POSTER DRAMA
+                    </span>
+                    <h2 class="text-2xl sm:text-4xl font-black text-white font-heading">
+                        🔥 KOLEKSI DRAMA TERBARU
+                    </h2>
+                    <p class="text-slate-300 text-xs sm:text-sm mt-1">
+                        Pilih poster dan tekan tombol di bawah untuk menonton drama favorit Anda.
+                    </p>
+                </div>
+            </div>
+
+            <!-- DRAMA POSTERS GRID (FULL LEBAR HP, 1 FOTO PER BARIS) -->
+            <div id="dramaGrid" class="grid grid-cols-1 gap-6 max-w-md sm:max-w-xl mx-auto">
+                <!-- Dynamic Content Generated via JS -->
+            </div>
+        </div>
+    </section>
+
+    <section id="pricingSection" class="py-16 relative z-10 bg-gradient-to-b from-obsidian via-surfaceDark to-obsidian border-t border-white/10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+            
+            <div class="text-center mb-8 bg-surfaceCard/90 border border-white/10 p-6 rounded-3xl shadow-2xl relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-amber-400 via-cyberpink-500 to-cyberpurple-600"></div>
+                
+                <span class="inline-flex items-center gap-2 bg-amber-400 text-obsidian px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-widest mb-3 shadow-neon-gold">
+                    <i class="fa-solid fa-crown text-obsidian"></i> PENAWARAN SPESIAL TERBATAS
+                </span>
+                
+                <h2 class="text-3xl sm:text-5xl font-black text-white font-heading tracking-tight mt-1 mb-2">
+                    99RB <span class="text-gradient-gold">AKSES SELAMANYA</span>
+                </h2>
+                
+                <p class="text-slate-100 text-sm sm:text-base font-medium max-w-2xl mx-auto leading-relaxed">
+                    Nikmati akses seumur hidup ke seluruh koleksi drama premium <strong class="text-amber-300">DramaJepang.com</strong> tanpa biaya bulanan, tanpa sensor, dan 100% bebas gangguan iklan.
+                </p>
+            </div>
+
+            <div class="max-w-2xl mx-auto text-center">
+                
+                <div class="inline-block bg-gradient-to-r from-amber-400 to-cyberpink-500 text-obsidian font-black text-xs tracking-widest uppercase px-5 py-1.5 rounded-full shadow-lg mb-4">
+                    PROMO EKSKLUSIF • SEKALI BAYAR
+                </div>
+
+                <div class="my-3 bg-obsidian/80 p-4 rounded-2xl border border-white/10">
+                    <span class="text-slate-400 text-xs sm:text-sm line-through block font-mono font-bold">Harga Normal: Rp 198.000 / Sekali Bayar</span>
+                    <div class="flex items-center justify-center gap-1 my-1">
+                        <span class="text-amber-400 text-xl font-bold">Rp</span>
+                        <span class="text-5xl sm:text-6xl font-black text-white font-heading tracking-tight">99.000</span>
+                        <span class="text-amber-300 text-xs sm:text-sm font-bold">/ selamanya</span>
+                    </div>
+                    <p class="text-neoncyan text-xs font-black tracking-wide">✨ CUKUP 1x BAYAR UNTUK AKSES SEUMUR HIDUP</p>
+                </div>
+
+                <hr class="border-white/15 my-6">
+
+                <ul class="text-left space-y-3 text-xs sm:text-sm text-slate-100 mb-8 font-semibold px-2 sm:px-0">
+                    <li class="flex items-center space-x-3 bg-white/5 p-2.5 rounded-xl border border-white/10">
+                        <i class="fa-solid fa-circle-check text-amber-400 text-lg shrink-0"></i>
+                        <span>Akses 100% Seluruh Episode Tanpa Kunci (Selamanya)</span>
+                    </li>
+                    <li class="flex items-center space-x-3 bg-white/5 p-2.5 rounded-xl border border-white/10">
+                        <i class="fa-solid fa-circle-check text-amber-400 text-lg shrink-0"></i>
+                        <span>Kualitas Gambar Super Jernih & Tajam</span>
+                    </li>
+                    <li class="flex items-center space-x-3 bg-white/5 p-2.5 rounded-xl border border-white/10">
+                        <i class="fa-solid fa-circle-check text-amber-400 text-lg shrink-0"></i>
+                        <span>100% Tanpa Sensor & Bebas Iklan Pop-up</span>
+                    </li>
+                    <li class="flex items-center space-x-3 bg-white/5 p-2.5 rounded-xl border border-white/10">
+                        <i class="fa-solid fa-circle-check text-amber-400 text-lg shrink-0"></i>
+                        <span>Tampilan Praktis & Cepat Di HP / Laptop</span>
+                    </li>
+                    <li class="flex items-center space-x-3 bg-white/5 p-2.5 rounded-xl border border-white/10">
+                        <i class="fa-solid fa-circle-check text-amber-400 text-lg shrink-0"></i>
+                        <span>Bebas Update Judul Terbaru Tanpa Biaya Tambahan</span>
+                    </li>
+                </ul>
+
+                <!-- OrderOnline Embed Form Container -->
+                <div class="mt-6 text-left bg-white text-slate-900 p-2 sm:p-6 rounded-2xl border-2 border-white shadow-2xl overflow-hidden w-full">
+                    <!-- OrderOnline Embed Code - v8.0.2 -->
+                    <div class="ooef w-full">
+                        <form class="orderonline-embed-form w-full" data-username="juragabuku" data-product-slug="hipnotis-perangsang-wanita-2" data-product-id="6a4bd23b248b16b8050eb678" id="oo-embed-form-hipnotis-perangsang-wanita-2-9959" data-origin="orderonline">
+                            <div class="ooef-loader"><style>.ooef-loader{visibility: hidden;opacity: 0;position: absolute;left: 0;right: 0;top: 0;bottom: 0;display: flex;justify-content: center;align-items: center;flex-direction: column;animation: ooLoadingIn 10s ease;-webkit-animation: ooLoadingIn 10s ease;animation-fill-mode: forwards;overflow: hidden}@keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}@-webkit-keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}.ooef-loader>div,.ooef-loader>div:after{border-radius: 50%;width: 2.5rem;height: 2.5rem}.ooef-loader>div{font-size: 10px;position: relative;text-indent: -9999em;border: .25rem solid #f5f5f5;border-left: .25rem solid #55c4cf;-webkit-transform: translateZ(0);-ms-transform: translateZ(0);transform: translateZ(0);-webkit-animation: ooLoading 1.1s infinite linear;animation: ooLoading 1.1s infinite linear}.ooef-loader.error>div{border-left: .25rem solid #ff4500;animation-duration: 5s}@-webkit-keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}@keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}</style><div aria-live="polite" role="status"><div>Loading...</div></div></div>
+                        </form>
+                    </div>
+                    <script>
+                    if (typeof xLogError != 'function') {
+                        var xLogError = function (error) {
+                            var req = new XMLHttpRequest();
+                            var payload = JSON.stringify({ url: document.location.href, line: error.line, stack: error.stack });
+                            var params = 'message=' + encodeURIComponent(error.name) + '&payload=' + encodeURIComponent(payload) + '&type=embed&level=error';
+                            req.open('POST', 'https://api.orderonline.id/log', true);
+                            req.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+                            req.send(params);
+                        };
+                    }
+                    try {
+                        if (typeof xEmbedScript != 'function') {
+                            var xEmbedScript = function () {
+                                !function(w, d, e, v, id, t, s) {
+                                    if (d.getElementById(id)) return;
+                                    t = d.createElement(e);t.async = !0;t.src = v;t.id = id;
+                                    s = d.getElementsByTagName(e)[0];
+                                    s.parentNode.insertBefore(t, s);
+                                }(window, document, 'script', 'https://cdn.orderonline.id/js/embed-v2-slim.min.js?v=8.0.2', 'oo-embed-js');
+                            };
+                        }
+                        if (typeof xEmbedInit != 'function') {
+                            var xEmbedInit = function (w, n) {
+                                if (w.ooe) return;
+                                n = w.ooe = function() {
+                                    n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+                                };
+                                if (!w._ooe) w._ooe = n;
+                                n.push = n;n.loaded = !0;n.version = '8.0.2';n.queue = [];
+                            };
+                        }
+                        xEmbedInit(window);
+                        ooe('setup', 'redirect', 'https://juragabuku.orderonline.id');
+                        ooe('init', '69cddc929bc2510ad80a6796', '6a4bd23b248b16b8050eb678', '6a4bd23b248b16b8050eb679', 'oo-embed-form-hipnotis-perangsang-wanita-2-9959', {"mode":"page","action":"Klik untuk pemesanan","title":"Form Pemesanan","triggerPixel":false,"triggerGtm":false});
+                        if (!window.jQuery) {
+                            !function(w, d, e, v, id, t, s) {
+                                if (d.getElementById(id)) return;
+                                t = d.createElement(e);t.async = !0;t.src = v;t.id = id;
+                                t.addEventListener('load', xEmbedScript);
+                                s = d.getElementsByTagName(e)[0];
+                                s.parentNode.insertBefore(t, s);
+                            }(window, document, 'script', 'https://cdn.orderonline.id/js/vendor/jquery.min.js', 'oo-embed-jquery');
+                        } else {
+                            xEmbedScript();
+                        }
+                    } catch (e) {
+                        xLogError(e);
+                        throw e;
+                    }
+                    </script>
+                    <!-- End OrderOnline Embed Code -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="border-t border-white/10 bg-obsidian py-8 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div class="flex items-center space-x-3">
+                <div class="w-8 h-8 rounded-lg bg-cyberpink-500 flex items-center justify-center text-white font-bold text-xs shadow-neon-pink">
+                    <i class="fa-solid fa-play"></i>
+                </div>
+                <span class="font-extrabold font-heading text-white text-sm tracking-wider">DRAMAJEPANG<span class="text-cyberpink-500">.COM</span></span>
+            </div>
+            <p class="text-xs text-slate-400 font-mono">
+                &copy; 2026 DramaJepang.com Cinema Experience. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- STICKY MOBILE NAVIGATION BAR -->
+    <div class="fixed bottom-0 left-0 right-0 z-40 bg-surfaceDark/95 backdrop-blur-md border-t border-white/10 p-2.5 sm:hidden flex items-center justify-around gap-2 shadow-2xl">
+        <button onclick="subscribeVIP()" class="w-full bg-gradient-to-r from-amber-500 via-cyberpink-500 to-cyberpurple-600 text-white font-black py-2.5 px-3 rounded-xl text-xs tracking-wider flex items-center justify-center space-x-1.5 shadow-neon-pink active:scale-95">
+            <i class="fa-solid fa-crown text-amber-300"></i>
+            <span>99RB SELAMANYA</span>
+        </button>
+    </div>
+
+    <script id="dramajepang-data" type="application/json">
+    [
+        { "id": 1, "poster": "https://images.unsplash.com/photo-1534447677768-be436bb09401?w=800&auto=format&fit=crop&q=80", "rating": "4.9", "link": "#pricingSection" },
+        { "id": 2, "poster": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800&auto=format&fit=crop&q=80", "rating": "5.0", "link": "#pricingSection" },
+        { "id": 3, "poster": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=800&auto=format&fit=crop&q=80", "rating": "4.8", "link": "#pricingSection" },
+        { "id": 4, "poster": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=800&auto=format&fit=crop&q=80", "rating": "4.9", "link": "#pricingSection" },
+        { "id": 5, "poster": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=800&auto=format&fit=crop&q=80", "rating": "4.9", "link": "#pricingSection" },
+        { "id": 6, "poster": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=800&auto=format&fit=crop&q=80", "rating": "5.0", "link": "#pricingSection" },
+        { "id": 7, "poster": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=800&auto=format&fit=crop&q=80", "rating": "4.7", "link": "#pricingSection" },
+        { "id": 8, "poster": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=800&auto=format&fit=crop&q=80", "rating": "5.0", "link": "#pricingSection" },
+        { "id": 9, "poster": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=800&auto=format&fit=crop&q=80", "rating": "4.8", "link": "#pricingSection" },
+        { "id": 10, "poster": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=800&auto=format&fit=crop&q=80", "rating": "4.9", "link": "https://link-poster-10-anda-di-sini.com" }
+    ]
+    </script>
+
+    <script>
+        let dramas = [];
+
+        // Safely load initial drama data
+        function loadInitialDramas() {
+            try {
+                const dataElement = document.getElementById('dramajepang-data');
+                if (dataElement) {
+                    return JSON.parse(dataElement.textContent);
+                }
+            } catch(e) {
+                console.error("Gagal membaca data drama default", e);
+            }
+            return [];
+        }
+
+        dramas = loadInitialDramas();
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initApp);
+        } else {
+            initApp();
+        }
+
+        function initApp() {
+            renderGallery();
+        }
+
+        function renderGallery() {
+            const grid = document.getElementById('dramaGrid');
+            if (!grid) return;
+            grid.innerHTML = '';
+
+            if (!dramas || dramas.length === 0) {
+                grid.innerHTML = `<p class="text-center text-slate-400 text-sm py-10">Belum ada foto poster.</p>`;
+                return;
+            }
+
+            dramas.forEach((item) => {
+                const card = document.createElement('div');
+                card.className = "group relative rounded-3xl overflow-hidden glass-card hover:border-cyberpink-500/80 transition duration-300 flex flex-col justify-between shadow-2xl w-full border border-white/15";
+                
+                card.innerHTML = `
+                    <div class="relative aspect-[3/4] w-full bg-slate-900 overflow-hidden cursor-pointer" 
+                         onclick="openDramaLink('${item.link || '#pricingSection'}')">
+                        <img src="${item.poster}" alt="Poster Drama" 
+                             onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1534447677768-be436bb09401?w=800&auto=format&fit=crop&q=80';"
+                             class="poster-img w-full h-full object-cover group-hover:scale-105 transition duration-500">
+
+                        <div class="absolute top-3 right-3 bg-black/80 backdrop-blur-md px-2.5 py-1 rounded-lg text-xs font-bold text-amber-400 border border-amber-500/30 flex items-center gap-1 shadow-lg">
+                            <i class="fa-solid fa-star text-[10px]"></i> ${item.rating || '4.9'}
+                        </div>
+
+                        <div class="absolute inset-0 bg-gradient-to-t from-obsidian/80 via-transparent to-transparent"></div>
+                    </div>
+
+                    <div class="p-3 bg-surfaceCard/95 border-t border-white/10">
+                        <button onclick="openDramaLink('${item.link || '#pricingSection'}')" class="w-full bg-gradient-to-r from-amber-500 via-cyberpink-500 to-cyberpurple-600 hover:from-amber-600 hover:to-cyberpurple-700 text-white font-black text-xs sm:text-sm py-3 rounded-xl flex items-center justify-center gap-2 active:scale-95 shadow-neon-pink tracking-wider">
+                            <i class="fa-solid fa-crown text-amber-300 text-xs"></i> NONTON SEKARANG
+                        </button>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function openDramaLink(url) {
+            if (!url || url === '#pricingSection') {
+                scrollToSection('pricingSection');
+            } else {
+                window.open(url, '_blank');
+            }
+        }
+
+        function scrollToSection(id) {
+            const el = document.getElementById(id);
+            if (el) el.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function subscribeVIP() {
+            scrollToSection('pricingSection');
+        }
+    </script>
+</body>
+</html>
